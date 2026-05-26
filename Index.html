@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GiftCodeDaily</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);
+    overflow:hidden;
+}
+
+.container{
+    text-align:center;
+    padding:40px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    box-shadow:0 0 30px rgba(0,255,255,0.3);
+    width:90%;
+    max-width:400px;
+}
+
+.logo{
+    font-size:38px;
+    font-weight:bold;
+    color:#00ffff;
+    text-shadow:0 0 15px #00ffff;
+    margin-bottom:15px;
+}
+
+.subtitle{
+    color:white;
+    font-size:18px;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:linear-gradient(45deg,#00ffff,#00ff99);
+    color:black;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:50px;
+    transition:0.3s;
+    box-shadow:0 0 20px #00ffff;
+}
+
+.btn:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 35px #00ffff;
+}
+
+.glow{
+    position:absolute;
+    width:300px;
+    height:300px;
+    background:#00ffff;
+    filter:blur(150px);
+    opacity:0.25;
+    z-index:-1;
+}
+
+.glow:nth-child(1){
+    top:-100px;
+    left:-100px;
+}
+
+.glow:nth-child(2){
+    bottom:-100px;
+    right:-100px;
+    background:#ff00ff;
+}
+</style>
+</head>
+
+<body>
+
+<div class="glow"></div>
+<div class="glow"></div>
+
+<div class="container">
+    <div class="logo">@GiftCodeDaily</div>
+    
+    <div class="subtitle">
+        Daily Login Bonus <br>
+        Free Gift Codes & Cashback
+    </div>
+
+    <a href="https://t.me/GiftCodeDaily" class="btn">
+        JOIN NOW
+    </a>
+</div>
+
+</body>
+</html>
