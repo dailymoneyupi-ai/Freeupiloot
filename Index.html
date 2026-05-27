@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GiftCodeDaily</title>
+<title>Free UPI Cashback</title>
 
 <style>
 *{
@@ -14,95 +14,100 @@
 }
 
 body{
-    height:100vh;
+    background:#0f0f0f;
+    color:white;
     display:flex;
     justify-content:center;
     align-items:center;
-    background:linear-gradient(135deg,#0f0c29,#302b63,#24243e);
-    overflow:hidden;
+    height:100vh;
 }
 
-.container{
-    text-align:center;
-    padding:40px;
+.card{
+    width:350px;
+    background:#161616;
+    border:2px solid #00ff99;
     border-radius:20px;
-    background:rgba(255,255,255,0.08);
-    backdrop-filter:blur(10px);
-    box-shadow:0 0 30px rgba(0,255,255,0.3);
-    width:90%;
-    max-width:400px;
+    padding:25px;
+    text-align:center;
+    box-shadow:0 0 25px #00ff99;
 }
 
 .logo{
-    font-size:38px;
+    font-size:32px;
     font-weight:bold;
-    color:#00ffff;
-    text-shadow:0 0 15px #00ffff;
-    margin-bottom:15px;
+    color:#00ff99;
+    margin-bottom:10px;
 }
 
-.subtitle{
-    color:white;
-    font-size:18px;
-    margin-bottom:30px;
+.title{
+    font-size:24px;
+    margin-bottom:10px;
+}
+
+.text{
+    color:#ccc;
+    margin-bottom:20px;
+    line-height:1.5;
+}
+
+.bonus{
+    font-size:28px;
+    color:#00ff99;
+    margin-bottom:20px;
+    font-weight:bold;
 }
 
 .btn{
-    display:inline-block;
-    padding:15px 35px;
-    background:linear-gradient(45deg,#00ffff,#00ff99);
+    display:block;
+    width:100%;
+    padding:14px;
+    margin-top:12px;
+    border:none;
+    border-radius:12px;
+    background:#00ff99;
     color:black;
-    text-decoration:none;
+    font-size:18px;
     font-weight:bold;
-    border-radius:50px;
+    cursor:pointer;
     transition:0.3s;
-    box-shadow:0 0 20px #00ffff;
 }
 
 .btn:hover{
-    transform:scale(1.08);
-    box-shadow:0 0 35px #00ffff;
+    transform:scale(1.05);
+    box-shadow:0 0 15px #00ff99;
 }
 
-.glow{
-    position:absolute;
-    width:300px;
-    height:300px;
-    background:#00ffff;
-    filter:blur(150px);
-    opacity:0.25;
-    z-index:-1;
-}
-
-.glow:nth-child(1){
-    top:-100px;
-    left:-100px;
-}
-
-.glow:nth-child(2){
-    bottom:-100px;
-    right:-100px;
-    background:#ff00ff;
+.footer{
+    margin-top:18px;
+    font-size:13px;
+    color:#777;
 }
 </style>
 </head>
 
 <body>
 
-<div class="glow"></div>
-<div class="glow"></div>
+<div class="card">
 
-<div class="container">
-    <div class="logo">@GiftCodeDaily</div>
-    
-    <div class="subtitle">
-        Daily Login Bonus <br>
-        Free Gift Codes & Cashback
-    </div>
+<div class="logo">FREE UPI</div>
 
-    <a href="https://t.me/GiftCodeDaily" class="btn">
-        JOIN NOW
-    </a>
+<div class="title">Get ₹500 Cashback</div>
+
+<div class="text">
+Instant cashback offer for new users.<br>
+Limited Time Bonus Available.
+</div>
+
+<div class="bonus">₹500 FREE</div>
+
+<button class="btn">Claim Now</button>
+
+<button class="btn">Join Telegram</button>
+
+<div class="footer">
+Offer Ends Soon ⚡
+</div>
+
 </div>
 
 </body>
